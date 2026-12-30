@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>เชื่อใจ</title>
+  <meta name="claude:search" content="เชื่อใจ (CHUEJAI) web preview of a Thai anti-scam app for older people. Check a suspicious message, link or number, reach family, open steps to take after a scam, and practise with calls, quizzes and spoken lessons. Large text on a pale ground with a blue main colour.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- home screen app: left out of the preview, see tools/build_web.sh -->
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <meta name="theme-color" content="#DDEEFD">
+  <meta name="apple-mobile-web-app-title" content="เชื่อใจ">
+  <script>if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js'))</script>
+  <!-- end home screen app -->
+  <style>body{margin:0;background:#f8fbff;color:#0b1f4a;font:22px/1.4 system-ui}#wait{padding:40px 20px;text-align:center}</style>
+</head>
+<body>
+  <p id="wait">กำลังเปิดแอปเชื่อใจ</p>
+  <script>addEventListener('flutter-first-frame',()=>document.getElementById('wait')?.remove())</script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
